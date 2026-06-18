@@ -1,0 +1,1 @@
+# Dinamizac_Socializa_CLEI-5_filosofia
