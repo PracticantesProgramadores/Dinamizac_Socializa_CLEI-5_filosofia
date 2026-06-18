@@ -1,1 +1,2 @@
-# Dinamizac_Socializa_CLEI-5_filosofia
+# proyecto-filosofia
+Proyecto Filosofía CLEI 5 P2
